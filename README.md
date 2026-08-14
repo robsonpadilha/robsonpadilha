@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+  Meu nome é Robson Padilha, estou iniciando na programação full stack.
+  <br>
+  <br>
+  <img src="https://scansource.com.br/wp-content/webp-express/webp-images/uploads/2024/02/Imagem-Principal.jpg.webp" width=500px alt="logo tecnologia">
 <!--
 **robsonpadilha/robsonpadilha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
